@@ -2,6 +2,14 @@
 
 > ARC Raiders domains, IPs, and ports affected by ISP blocking in Russia — captured with Wireshark and tested on European servers. Frequently updated.
 
+## Address list / Список адресов
+
+[Open the ready-to-use exact address list / Открыть готовый список точных адресов](addresses.txt)
+
+The list contains no wildcards or CIDR ranges. Categories and ports are marked with `#` comments.
+
+Список не содержит масок и CIDR-диапазонов. Категории и порты отмечены комментариями `#`.
+
 ## English
 
 A community-maintained list of ARC Raiders domains, IP addresses, and ports affected by RKN blocking in Russia.
